@@ -1,8 +1,19 @@
 # Python
 __pycache__/
+.pytest_cache/
+
 # PyCharm
 .idea/
+
 # Venv
 .venv/
-# Env
+
+# Env (login do SIGAA)
 .env
+
+# Dados coletados do SIGAA, registro da coleta e cache do Nominatim: cada
+# instituição gera os seus com o web_scraper.py
+dados/
+
+# Captura de tela do SIGAA salva pelo scraper em caso de erro
+erro_sigaa.png

@@ -1,14 +1,27 @@
 [project]
 name = "OBESC"
 version = "0.1.0"
-description = "Projeto de extensão da UFSJ que permite localizar, filtrar e detalhar as atividades de extensão em um mapa da cidade de São João del-Rei."
+description = "Mapa interativo das ações de extensão de instituições que usam o SIGAA, com coleta automática dos dados por web scraping."
+authors = [{ name = "Thiago Rocha de Moraes" }]
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
 requires-python = ">=3.14"
 dependencies = [
+    "branca>=0.8.2",
     "folium>=0.20.0",
-    "pandas>=3.0.0",
-    "pandas-stubs~=3.0.2",
-    "playwright>=1.58.0",
-    "python-dotenv>=1.2.2",
-    "streamlit>=1.54.0",
-    "streamlit-folium>=0.26.1",
+    "pandas>=3.1.1",
+    "playwright>=1.64.1",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.67.0",
+    "streamlit-folium>=0.27.4",
 ]
+
+[dependency-groups]
+dev = [
+    "pandas-stubs~=3.1.0",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

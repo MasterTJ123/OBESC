@@ -1,0 +1,34 @@
+# Configuração do OBESC para uma instituição.
+#
+# Para usar o OBESC em outra instituição que use o SIGAA, edite este arquivo
+# com os dados da sua instituição.
+
+[instituicao]
+# Sigla e nome da instituição, usados nos textos do mapa.
+sigla = "UFSJ"
+nome = "Universidade Federal de São João del-Rei"
+
+[coleta]
+# Endereço da tela de login do SIGAA da instituição.
+url_login = "https://www.sig.ufsj.edu.br/sigaa/"
+
+# Município das ações a coletar, escrito como aparece no SIGAA.
+# Só são coletadas as ações realizadas nele.
+municipio = "São João del-Rei"
+
+# Estado do município, escrito como aparece no SIGAA. Necessário porque há
+# municípios com o mesmo nome em estados diferentes.
+estado = "Minas Gerais"
+
+# Ano das ações de extensão a coletar.
+ano = 2025
+
+# Pausa, em segundos, entre uma ação e outra, para não sobrecarregar o SIGAA.
+pausa = 0.5
+
+# Mostra o navegador durante a coleta, para acompanhar ou investigar erros.
+navegador_visivel = false
+
+[mapa]
+# Título exibido no topo do app.
+titulo = "Ações de extensão da UFSJ"
